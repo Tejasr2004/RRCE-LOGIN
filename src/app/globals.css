@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  /* Slate 50 */
+  --foreground: #0f172a;
+  /* Slate 900 */
+
+  --primary: #002147;
+  /* RRCE Navy Blue */
+  --primary-foreground: #ffffff;
+
+  --secondary: #FFD700;
+  /* RRCE Gold */
+  --secondary-foreground: #002147;
+
+  --muted: #f1f5f9;
+  /* Slate 100 */
+  --muted-foreground: #64748b;
+  /* Slate 500 */
+
+  --accent: #FFD700;
+  --accent-foreground: #002147;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #002147;
+
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+}
+
+.college-gradient {
+  background: linear-gradient(135deg, #002147 0%, #003366 100%);
+}
